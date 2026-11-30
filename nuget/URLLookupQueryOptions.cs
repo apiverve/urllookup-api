@@ -11,7 +11,7 @@ namespace APIVerve.API.URLLookup
     public class URLLookupQueryOptions
     {
         /// <summary>
-        /// The URL to lookup the location of. Include the https protocol
+        /// The URL to lookup the location of. Without a scheme, https:// is assumed
         /// </summary>
         [JsonProperty("url")]
         public string Url { get; set; }
