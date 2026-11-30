@@ -78,8 +78,8 @@ paths:
                 url:
                   type: string
                   description: >-
-                    The URL to lookup the location of. Include the https
-                    protocol
+                    The URL to lookup the location of. Without a scheme,
+                    https:// is assumed
               required:
                 - url
 components:
